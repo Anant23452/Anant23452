@@ -9,7 +9,7 @@
 
 ## 💫 About Me
 
-🎓 B.Tech final Year | Full Stack Developer | AI Enthusiast  
+🎓 B.Tech final Year | Full Stack AI Developer | Building Automation
 🔨 Currently building: Newbert  — an AI-powered Placement Prediction Agent with React + Node.js  
 🌱 Learning: **System Design · DSA in JavaScript (Namaste DSA by Akshay Saini) · TypeScript**  
 💼 Open to: **Internships & Full-time SDE roles**  
