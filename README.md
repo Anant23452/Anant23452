@@ -1,139 +1,41 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Anant%20Patel%20%7C%20Full%20Stack%20Dev&fontSize=60&fontAlign=50)
+# Hi, I'm Anant Patel
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00FF99&center=true&vCenter=true&width=600&lines=Full+Stack+Engineer;React+%2B+Node.js;DSA+Enthusiast" alt="Typing SVG" />
-</div>
+**Building Newbert · Open to junior AI engineering and full-stack roles**
 
----
+I'm building [Newbert](https://www.newbert.in/), a startup in development that helps students connect their learning, projects and coding activity with a clearer preparation plan. I want to build practical AI products that people can understand and use.
 
+My work brings together web applications, backend APIs and LLM integrations. I use AI-assisted development and no-code tools as part of my workflow, especially for Newbert AI Video and Make My Marriage. I'm strengthening the engineering behind those products through integration work, debugging, tests and clearer documentation.
 
-## 💫 About Me
+## My main project: Newbert
 
-🎓 B.Tech final Year | Full Stack AI Developer | Building Automation
-🔨 Currently building: Newbert  — an AI-powered Placement Prediction Agent with React + Node.js  
-🌱 Learning: **System Design · DSA in JavaScript (Namaste DSA by Akshay Saini) · TypeScript**  
-💼 Open to: **Internships & Full-time SDE roles**  
-📍 India
+Students often have courses, coding profiles and job descriptions in different places. Newbert brings that information into one workspace to help answer: **What should I work on next, and why?**
 
----
+- Student profiles, project evidence, alumni journeys, job matching and study tools.
+- Gemini-assisted extraction and explanations, with deterministic logic for evidence coverage and priorities.
+- A focus on useful next actions, transparent limitations and reliable behavior when a provider fails.
 
-## 🚀 Featured Projects
+Readiness and match values describe available evidence against requirements; they are not placement guarantees. The next product work is better evaluation, smoother onboarding and feedback from student pilots.
 
-| Project | Tech Stack | Live |
-|--------|-----------|------|
-| [🤖 Newbert](https://github.com/Anant23452/Newbert2.0) | React, Node.js, AI APIs |[link](https://newbert-frontend.vercel.app/) |
-| [🎬 Newbert AI Video](https://github.com/Anant23452/NewbertAiVideo) | Next.js, TypeScript, Fastify, PostgreSQL, Supabase | [Link](https://newbert-ai-video-git-main-newbert07-5307.vercel.app/) |
-| [💘 DevHub](https://github.com/Anant23452/devhub/tree/master) | Next.js, Node, MongoDB |[link](https://devhub-annt001.vercel.app/) |
-| [📦 Do-shop](https://github.com/Anant23452/Do-shop) | JavaScript, React, Tailwind |[live](https://do-shop-eight.vercel.app/) |
-| [☕ Github-Explorer](https://github.com/Anant23452/Github-explore) | React, Tailwind |[Live](https://github-explore-pi.vercel.app/) |
+[Website](https://www.newbert.in/) · [Code and setup](https://github.com/Anant23452/Newbert2.0) · [AI implementation](https://github.com/Anant23452/Newbert2.0/blob/main/docs/AI_SYSTEM.md)
 
+## Selected projects
 
----
+| Project | What I'm building or learning |
+| --- | --- |
+| [Newbert](https://github.com/Anant23452/Newbert2.0) | **Startup flagship.** A student career and learning workspace combining profile evidence, job requirements and preparation actions. |
+| [Newbert AI Video](https://github.com/Anant23452/NewbertAiVideo) | An AI-assisted Hindi/Hinglish educational video workflow with narration, rendering and private workspaces. Under development; Instagram/Facebook publishing automation is unfinished. |
+| [DevTinder frontend](https://github.com/Anant23452/Devtinder) · [backend](https://github.com/Anant23452/Devtinder-backend) | A developer-networking learning project covering authentication, profiles, connections and chat, with ongoing correctness and security improvements. |
+| [GitHub Profile Explorer](https://github.com/Anant23452/Github-explore) | Public profile and repository exploration, with attention to API pagination, loading states and request cancellation. |
+| [Make My Marriage](https://github.com/Anant23452/make-my-marri) | An AI-assisted wedding-planning application with account and family-access foundations. Early milestones; the full planning workflow is still being built. |
 
-## 🛠️ Tech Stack
+## What I'm focusing on
 
-**Frontend**  
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![GSAP](https://img.shields.io/badge/-GSAP-88CE02?style=flat-square&logo=greensock&logoColor=white)
+**Working with:** JavaScript, TypeScript, React, Next.js, Node.js, Express, Fastify, MongoDB, PostgreSQL and LLM APIs.
 
-**Backend & Database**  
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/-Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+**Learning more deeply:** structured outputs, grounding answers in source evidence, model evaluation, retrieval, latency/cost trade-offs, testing and maintainable application design. I also practise DSA alongside product work.
 
-**Languages & DSA**  
-![JavaScript](https://img.shields.io/badge/-JavaScript%20DSA-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/-Java-E34F26?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+I'm looking for a junior role where I can contribute to real AI applications, learn from code review and take responsibility for improving a feature from integration through verification.
 
-**Tools**  
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Canva](https://img.shields.io/badge/-Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
+## Connect
 
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<table>
-<tr>
-<td>
-
-<a href="https://github.com/Anant23452">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Anant23452&theme=chartreuse_dark" alt="GitHub Stats"/>
-</a>
-
-</td>
-<td>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Anant23452&theme=chartreuse_dark" alt="Most Commit Language"/>
-
-</td>
-</tr>
-</table>
-
-</div>
-
-
-## 🔥 GitHub Streak
-
-<a href="https://github.com/Anant23452">
-  <img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=Anant23452&theme=chartreuse-dark&hide_border=true" />
-</a>
-<a href="https://github.com/Anant23452">
-  <img
-    src="https://awesome-github-stats.azurewebsites.net/user-stats/Anant23452?theme=github-dark&cardType=level"
-    alt="GitHub Level Stats"
-  />
-</a>
-
----
-
-## 📈 Contribution Activity
-<img alt="Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Anant23452&theme=github-compact&hide_border=true" />
-
-
----
-
-## 🧩 LeetCode Stats
-
-<div align="center">
-
-[![LeetCode Stats](https://leetcard.jacoblin.cool/anant_1704?theme=dark&font=Karma&ext=heatmap)](https://leetcode.com/u/anant_1704/)
-
-</div>
-
-
-
-
-
-
-
-
-## 🤝 Connect with Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anant-k-patel-3734b4296/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/anant_1704/)
-[![Monkeytype](https://img.shields.io/badge/Monkeytype-E2B714?style=for-the-badge&logoColor=black)](https://monkeytype.com/profile/Annnt)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF7139?style=for-the-badge&logo=firefox-browser&logoColor=white)](https://anant23452.github.io/Annt-last-Portfolio/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Anant23452)
-
-</div>
-
----
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=anant23452&label=Profile+Views&color=brightgreen&style=flat" />
-</div>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff416c,100:ff4b2b&height=180&section=footer&text=Thanks+for+visiting!+%F0%9F%9A%80&fontSize=28&animation=twinkling&fontAlignY=75" />
-</p>
+[LinkedIn](https://www.linkedin.com/in/anant-k-patel-3734b4296/) · [Portfolio](https://anant23452.github.io/Annt-last-Portfolio/) · [LeetCode](https://leetcode.com/u/anant_1704/)
