@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/doomsday-header.svg" alt="Anant Patel — Building Newbert | AI engineering and full-stack development" width="100%" />
+</p>
+
 # Hi, I'm Anant Patel
 
 **Building Newbert · Open to junior AI engineering and full-stack roles**
@@ -5,6 +9,8 @@
 I'm building [Newbert](https://www.newbert.in/), a startup in development that helps students connect their learning, projects and coding activity with a clearer preparation plan. I want to build practical AI products that people can understand and use.
 
 My work brings together web applications, backend APIs and LLM integrations. I use AI-assisted development and no-code tools as part of my workflow, especially for Newbert AI Video and Make My Marriage. I'm strengthening the engineering behind those products through integration work, debugging, tests and clearer documentation.
+
+<img src="./assets/doomsday-divider.svg" alt="" width="100%" />
 
 ## My main project: Newbert
 
@@ -36,16 +42,18 @@ Readiness and match values describe available evidence against requirements; the
 
 I'm looking for a junior role where I can contribute to real AI applications, learn from code review and take responsibility for improving a feature from integration through verification.
 
+<img src="./assets/doomsday-divider.svg" alt="" width="100%" />
+
 ## GitHub activity & stats
 
-[![GitHub account created](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FAnant23452&query=%24.created_at&label=GitHub%20joined&color=2563eb&logo=github)](https://github.com/Anant23452)
-[![GitHub followers](https://img.shields.io/github/followers/Anant23452?label=Followers&color=2563eb&logo=github)](https://github.com/Anant23452?tab=followers)
+[![GitHub account created](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FAnant23452&query=%24.created_at&label=GitHub%20joined&color=285c33&logo=github&style=flat-square)](https://github.com/Anant23452)
+[![GitHub followers](https://img.shields.io/github/followers/Anant23452?label=Followers&color=285c33&logo=github&style=flat-square)](https://github.com/Anant23452?tab=followers)
 
-[![GitHub contribution streak, total contributions and longest streak](https://streak-stats.demolab.com/?user=Anant23452&theme=tokyonight)](https://github.com/Anant23452#contribution-graph)
+[![GitHub contribution streak, total contributions and longest streak](https://streak-stats.demolab.com/?user=Anant23452&background=07110B&border=2C633A&stroke=2C633A&ring=8AFF63&fire=39FF14&currStreakNum=C8FF72&sideNums=B0F7A8&currStreakLabel=8AFF63&sideLabels=D0F5D2&dates=92B49B)](https://github.com/Anant23452#contribution-graph)
 
-[![GitHub activity statistics and community rank](https://github-stats-extended.vercel.app/api?username=Anant23452&show_icons=true&theme=tokyonight)](https://github.com/stats-organization/github-stats-extended)
+[![GitHub activity statistics and community rank](https://github-stats-extended.vercel.app/api?username=Anant23452&show_icons=true&theme=merko&bg_color=07110B&title_color=A3FF69&text_color=D0F5D2&icon_color=72FF4D&border_color=2C633A)](https://github.com/stats-organization/github-stats-extended)
 
-[![Top repository languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Anant23452&layout=compact&theme=tokyonight)](https://github.com/Anant23452?tab=repositories)
+[![Top repository languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Anant23452&layout=compact&theme=merko&bg_color=07110B&title_color=A3FF69&text_color=D0F5D2&icon_color=72FF4D&border_color=2C633A)](https://github.com/Anant23452?tab=repositories)
 
 [Contribution history](https://github.com/Anant23452#contribution-graph) · [Repositories](https://github.com/Anant23452?tab=repositories)
 
@@ -53,4 +61,6 @@ The cards use publicly available GitHub data and refresh independently. The comm
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/anant-k-patel-3734b4296/) · [Portfolio](https://anant23452.github.io/Annt-last-Portfolio/) · [LeetCode](https://leetcode.com/u/anant_1704/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-285c33?style=flat-square&logo=linkedin&logoColor=A3FF69)](https://www.linkedin.com/in/anant-k-patel-3734b4296/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-285c33?style=flat-square&logo=github&logoColor=A3FF69)](https://anant23452.github.io/Annt-last-Portfolio/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Practice-285c33?style=flat-square&logo=leetcode&logoColor=A3FF69)](https://leetcode.com/u/anant_1704/)
