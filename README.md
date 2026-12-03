@@ -36,6 +36,21 @@ Readiness and match values describe available evidence against requirements; the
 
 I'm looking for a junior role where I can contribute to real AI applications, learn from code review and take responsibility for improving a feature from integration through verification.
 
+## GitHub activity & stats
+
+[![GitHub account created](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FAnant23452&query=%24.created_at&label=GitHub%20joined&color=2563eb&logo=github)](https://github.com/Anant23452)
+[![GitHub followers](https://img.shields.io/github/followers/Anant23452?label=Followers&color=2563eb&logo=github)](https://github.com/Anant23452?tab=followers)
+
+[![GitHub contribution streak, total contributions and longest streak](https://streak-stats.demolab.com/?user=Anant23452&theme=tokyonight)](https://github.com/Anant23452#contribution-graph)
+
+[![GitHub activity statistics and community rank](https://github-stats-extended.vercel.app/api?username=Anant23452&show_icons=true&theme=tokyonight)](https://github.com/stats-organization/github-stats-extended)
+
+[![Top repository languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Anant23452&layout=compact&theme=tokyonight)](https://github.com/Anant23452?tab=repositories)
+
+[Contribution history](https://github.com/Anant23452#contribution-graph) · [Repositories](https://github.com/Anant23452?tab=repositories)
+
+The cards use publicly available GitHub data and refresh independently. The community rank is a third-party activity estimate, not an official GitHub ranking or a measure of engineering skill. Language percentages reflect repository contents, not proficiency.
+
 ## Connect
 
 [LinkedIn](https://www.linkedin.com/in/anant-k-patel-3734b4296/) · [Portfolio](https://anant23452.github.io/Annt-last-Portfolio/) · [LeetCode](https://leetcode.com/u/anant_1704/)
