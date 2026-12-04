@@ -12,18 +12,6 @@ My work brings together web applications, backend APIs and LLM integrations. I u
 
 <img src="./assets/doomsday-divider.svg" alt="" width="100%" />
 
-## My main project: Newbert
-
-Students often have courses, coding profiles and job descriptions in different places. Newbert brings that information into one workspace to help answer: **What should I work on next, and why?**
-
-- Student profiles, project evidence, alumni journeys, job matching and study tools.
-- Gemini-assisted extraction and explanations, with deterministic logic for evidence coverage and priorities.
-- A focus on useful next actions, transparent limitations and reliable behavior when a provider fails.
-
-Readiness and match values describe available evidence against requirements; they are not placement guarantees. The next product work is better evaluation, smoother onboarding and feedback from student pilots.
-
-[Website](https://www.newbert.in/) · [Code and setup](https://github.com/Anant23452/Newbert2.0) · [AI implementation](https://github.com/Anant23452/Newbert2.0/blob/main/docs/AI_SYSTEM.md)
-
 ## Selected projects
 
 | Project | What I'm building or learning |
@@ -36,63 +24,9 @@ Readiness and match values describe available evidence against requirements; the
 
 <img src="./assets/doomsday-divider.svg" alt="" width="100%" />
 
-## Engineering skill tree
-
-A map of the systems I work with, with project evidence and active learning areas. Select the graphic for the interactive experience, or expand the branches directly here.
-
-<a href="https://anant23452.github.io/Anant23452/skill-tree.html"><img src="./assets/skill-tree.svg" alt="Skill tree: AI engineering, web systems, data layer, delivery and problem solving" width="100%" /></a>
-
-[Explore interactive skill tree](https://anant23452.github.io/Anant23452/skill-tree.html) · [View page source](./skill-tree.html)
-
-<details>
-<summary><strong>01 · AI Engineering — LLMs, RAG and evaluation</strong></summary>
-
-- **Project experience:** Gemini APIs, prompt design, structured output, grounded explanations and deterministic application logic. [Newbert AI system](https://github.com/Anant23452/Newbert2.0/blob/main/docs/AI_SYSTEM.md)
-- **Building and learning:** document chunking, embeddings, Qdrant, retrieval and context construction in a RAG experiment.
-- **Next focus:** model evaluation, latency/cost trade-offs, retrieval quality and failure handling.
-
-</details>
-
-<details>
-<summary><strong>02 · Web Systems — frontend and backend</strong></summary>
-
-- **Frontend:** HTML, CSS, JavaScript, TypeScript, React and Next.js; API integration, request cancellation and loading states. [GitHub Profile Explorer](https://github.com/Anant23452/Github-explore)
-- **Backend:** Node.js, Express, Fastify, REST APIs, authentication, authorization and input validation. [DevTinder backend](https://github.com/Anant23452/Devtinder-backend)
-- **Product workflow:** AI-assisted development, integration, debugging and verification. [Newbert AI Video](https://github.com/Anant23452/NewbertAiVideo)
-
-</details>
-
-<details>
-<summary><strong>03 · Data Layer — databases and retrieval</strong></summary>
-
-- **MongoDB:** document models, Mongoose, CRUD, schemas and uniqueness constraints.
-- **PostgreSQL:** relational models, migrations and integration tests. [Video project](https://github.com/Anant23452/NewbertAiVideo)
-- **Vector search:** Qdrant collections, embeddings and similarity search; actively learning.
-
-</details>
-
-<details>
-<summary><strong>04 · Delivery &amp; Problem Solving — cloud, testing and DSA</strong></summary>
-
-- **Deployment:** AWS EC2, Ubuntu, Nginx, PM2, Vercel, Render and environment configuration.
-- **Engineering quality:** Git, CI, unit/integration tests, debugging and secret hygiene. [Newbert testing](https://github.com/Anant23452/Newbert2.0/blob/main/docs/TESTING.md)
-- **Problem solving:** practising data structures and algorithms. [LeetCode](https://leetcode.com/u/anant_1704/)
-
-</details>
-
-<details>
-<summary><strong>Learning timeline — expand milestones</strong></summary>
-
-| Period | Milestone |
-| --- | --- |
-| Jun 2023 | Joined GitHub. |
-| 2025 | JavaScript, Node.js and DSA learning. |
-| 2026 | Building full-stack projects, Newbert and AI-assisted video workflows. |
-| Dec 2026 | Experimenting with embeddings, Qdrant and RAG; deepening evaluation and reliability. |
-
-Selected milestones, not a claim of mastery or a complete history.
-
-</details>
+<p align="center">
+  <a href="https://anant23452.github.io/Anant23452/skill-tree.html"><img src="./assets/explore-skills.svg" alt="Explore Skills &amp; Timeline" width="320" /></a>
+</p>
 
 <img src="./assets/doomsday-divider.svg" alt="" width="100%" />
 
