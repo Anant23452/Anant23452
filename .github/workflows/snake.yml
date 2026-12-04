@@ -18,7 +18,7 @@ jobs:
           github_user_name: Anant23452
           outputs: |
             dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=%238AFF63&color_dots=%230b1810,%23163620,%23285c33,%2353aa42,%23a3ff69
 
       - name: Push snake animation
         uses: crazy-max/ghaction-github-pages@v4
