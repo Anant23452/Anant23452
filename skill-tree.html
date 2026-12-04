@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Skill tree | Anant Patel</title>
+<style>
+:root{--bg:#050b07;--panel:#0b1810;--line:#2b6039;--glow:#8aff63;--lime:#c8ff72;--text:#e0f4e1;--muted:#9dbfa4;--mx:50%;--my:24%}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.65 system-ui,sans-serif;color:var(--text);background:var(--bg)}
+body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(560px circle at var(--mx) var(--my),#1247228a,transparent 65%),linear-gradient(#122d1960 1px,transparent 1px),linear-gradient(90deg,#122d1960 1px,transparent 1px);background-size:auto,32px 32px,32px 32px}
+a{color:var(--lime);text-underline-offset:4px}
+a:hover{color:#fff;text-decoration-color:var(--glow)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--lime);outline-offset:4px}
+main{width:min(1060px,calc(100% - 36px));margin:auto;padding:24px 0 60px}
+nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:25px}
+nav a,.btn{display:inline-flex;align-items:center;gap:.5em;padding:8px 14px;border:1px solid var(--line);border-radius:7px;color:var(--lime);text-decoration:none;background:#0a180f;font:600 13px/1.4 system-ui;transition:background .2s,box-shadow .2s,transform .2s}
+.btn{cursor:pointer}
+nav a:hover,.btn:hover{transform:translateY(-2px);background:#153522;box-shadow:0 0 18px #50fb3026}
+.mark{font:600 12px/1.5 ui-monospace,monospace;letter-spacing:.16em;color:var(--glow)}
+.hero{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:16px;padding:40px clamp(20px,5vw,52px);background:linear-gradient(115deg,#0b1811,#07110bf0)}
+.hero svg{position:absolute;right:0;top:0;width:min(48%,420px);height:100%;opacity:.45;pointer-events:none;transition:transform .2s}
+.hero .copy{position:relative;max-width:670px}
+h1{font-size:clamp(36px,6vw,68px);line-height:1.08;letter-spacing:-.045em;color:var(--lime);margin:14px 0}
+h2{margin:42px 0 12px;letter-spacing:-.025em;font-size:clamp(23px,3.5vw,32px)}
+p{margin:8px 0;color:var(--muted)}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0}
+.root{position:relative;width:fit-content;margin:0 auto;padding:12px 22px;border:1px solid var(--glow);border-radius:9px;background:#152d19;color:var(--lime);font:700 14px ui-monospace,monospace;box-shadow:0 0 24px #8aff6318;text-align:center}
+.root:after{content:"";position:absolute;left:50%;top:100%;height:24px;border-left:1px solid var(--line)}
+.tree{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;position:relative;padding-top:24px}
+.tree:before{content:"";position:absolute;left:25%;right:25%;top:12px;border-top:1px solid var(--line)}
+.branch{border:1px solid var(--line);border-radius:12px;background:linear-gradient(130deg,#0b1a11,#09130d);transition:border-color .2s,box-shadow .2s}
+.branch:hover,.branch[open]{border-color:#72bd59;box-shadow:0 0 18px #72ff4d0e}
+summary{cursor:pointer;padding:16px 18px;font-weight:700;color:var(--lime);list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";float:right;font:700 20px/1.1 monospace;color:var(--glow)}
+details[open]>summary:after{content:"−"}
+summary span{display:block;font:500 12px/1.6 ui-monospace,monospace;color:var(--muted);margin-top:5px;letter-spacing:.03em}
+.branch-content{padding:0 17px 18px}
+.twig{border-left:2px solid #31623c;margin:10px 0;padding:0 0 0 12px}
+.twig summary{padding:9px 0;color:#dcf6dc;font-size:14px}
+.twig p{padding-bottom:8px;font-size:14px}
+.twig ul{margin:2px 0 10px;padding-left:20px;color:#bfd9c0;font-size:14px}
+.tag{display:inline-block;border:1px solid #345c39;padding:2px 8px;border-radius:99px;font-size:11px;letter-spacing:.03em;color:#b6e1ab;margin-top:6px}
+.timeline{border-left:2px solid var(--line);margin:16px 0 0 9px;padding:0 0 0 22px}
+.milestone{position:relative;padding:14px 0 17px;border-bottom:1px solid #1b3322}
+.milestone:before{content:"";position:absolute;left:-29px;top:24px;width:11px;height:11px;border-radius:50%;background:var(--glow);box-shadow:0 0 12px #72ff4d65}
+.milestone strong{display:block;color:var(--lime);font-size:18px}
+.milestone small{font-family:ui-monospace,monospace;color:var(--muted)}
+footer{margin-top:35px;border-top:1px solid var(--line);padding-top:20px;color:var(--muted);font-size:13px}
+.reveal.ready{opacity:0;transform:translateY(16px);transition:opacity .45s ease,transform .45s ease}
+.reveal.ready.visible{opacity:1;transform:none}
+@media(max-width:650px){.tree{grid-template-columns:1fr}.tree:before{left:50%;right:50%}.hero{padding:28px 22px}.hero svg{opacity:.22;width:80%}.mark{font-size:10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.reveal.ready{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="https://github.com/Anant23452">← GitHub profile</a><span class="mark">NEWBERT / ENGINEERING LOG</span><a href="https://www.newbert.in/">Newbert ↗</a></nav>
+<header class="hero">
+<svg viewBox="0 0 350 280" aria-hidden="true"><g fill="none" stroke="#7cff54"><circle cx="190" cy="140" r="108" stroke-dasharray="18 5 2 5"/><circle cx="190" cy="140" r="83" stroke-opacity=".5"/><circle cx="190" cy="140" r="53" stroke-dasharray="2 6"/><ellipse cx="190" cy="140" rx="140" ry="44" transform="rotate(-27 190 140)" stroke-opacity=".7"/><path d="M190 13v25m0 204v25M48 140h30m224 0h30M190 99l38 67h-76z"/></g></svg>
+<div class="copy"><span class="mark">CAPABILITY MAP // INTERACTIVE</span><h1>Engineering skill tree</h1><p>Building Newbert while deepening my understanding of full-stack systems and applied AI. Explore the branches to see what I have used in projects and what I am still learning.</p></div>
+</header>
+<section aria-labelledby="skills-heading">
+<h2 id="skills-heading">Explore the branches</h2><p>Open a branch, then open its child nodes. Project links provide concrete evidence. The tree does not claim mastery or assign artificial skill percentages.</p>
+<div class="toolbar"><button type="button" class="btn" id="expand">Expand all</button><button type="button" class="btn" id="collapse">Collapse all</button></div>
+<div class="root">PRODUCT ENGINEERING</div>
+<div class="tree">
+<details class="branch" open><summary>01 / AI Engineering<span>LLM applications · retrieval · evaluation</span></summary><div class="branch-content">
+<details class="twig"><summary>LLM applications</summary><ul><li>Gemini API integration and prompt design</li><li>Structured output and grounded explanations</li><li>Separating deterministic scoring from model-generated text</li></ul><a href="https://github.com/Anant23452/Newbert2.0/blob/main/docs/AI_SYSTEM.md">Newbert AI implementation ↗</a></details>
+<details class="twig"><summary>Retrieval-augmented generation</summary><ul><li>Document chunking and embeddings</li><li>Qdrant vector storage and similarity search</li><li>Context construction and model response</li></ul><span class="tag">Learning / indexing experiment</span></details>
+<details class="twig"><summary>Reliability & evaluation</summary><p>Currently deepening model evaluation, retrieval quality, latency and cost trade-offs, and failure handling.</p><span class="tag">Active learning</span></details>
+</div></details>
+<details class="branch"><summary>02 / Web Systems<span>Frontend · API · authentication</span></summary><div class="branch-content">
+<details class="twig"><summary>Frontend</summary><ul><li>HTML, CSS, JavaScript, TypeScript</li><li>React, Next.js and responsive interfaces</li><li>Async requests, loading/error states and cancellation</li></ul><a href="https://github.com/Anant23452/Github-explore">GitHub Profile Explorer ↗</a></details>
+<details class="twig"><summary>Backend</summary><ul><li>Node.js, Express, Fastify and REST APIs</li><li>Authentication, authorization and request validation</li><li>Chat and payment integration practice</li></ul><a href="https://github.com/Anant23452/Devtinder-backend">DevTinder backend ↗</a></details>
+<details class="twig"><summary>AI-assisted product delivery</summary><p>Using AI-assisted and no-code workflows, then improving integrations, tests and documentation.</p><a href="https://github.com/Anant23452/NewbertAiVideo">Newbert AI Video ↗</a></details>
+</div></details>
+<details class="branch"><summary>03 / Data Layer<span>Databases · schemas · retrieval</span></summary><div class="branch-content">
+<details class="twig"><summary>MongoDB</summary><ul><li>Documents and collections</li><li>Mongoose schemas and CRUD queries</li><li>Unique constraints and application-side validation</li></ul><a href="https://github.com/Anant23452/Devtinder-backend">Backend evidence ↗</a></details>
+<details class="twig"><summary>PostgreSQL</summary><ul><li>Relational models and migrations</li><li>Queries and integration testing in product workflows</li></ul><a href="https://github.com/Anant23452/NewbertAiVideo">Video application ↗</a></details>
+<details class="twig"><summary>Vector databases</summary><p>Qdrant collections, embedding dimensionality, cosine similarity and payload retrieval; learning through a RAG prototype.</p><span class="tag">Active learning</span></details>
+</div></details>
+<details class="branch"><summary>04 / Delivery & Problem Solving<span>Deployment · quality · DSA</span></summary><div class="branch-content">
+<details class="twig"><summary>Cloud & deployment</summary><ul><li>AWS EC2, Ubuntu, Nginx and PM2</li><li>Vercel, Render and environment configuration</li><li>DNS, reverse proxy and HTTPS concepts</li></ul></details>
+<details class="twig"><summary>Engineering quality</summary><ul><li>Git, GitHub and CI</li><li>Unit and integration testing</li><li>Debugging and secret hygiene</li></ul><a href="https://github.com/Anant23452/Newbert2.0/blob/main/docs/TESTING.md">Newbert testing ↗</a></details>
+<details class="twig"><summary>Data structures & algorithms</summary><p>Practising algorithmic thinking and problem solving alongside product work.</p><a href="https://leetcode.com/u/anant_1704/">LeetCode practice ↗</a></details>
+</div></details>
+</div></section>
+<section class="reveal" aria-labelledby="timeline-heading">
+<h2 id="timeline-heading">Learning timeline</h2><p>Selected milestones, not an exhaustive history or a claim of mastery.</p>
+<div class="timeline">
+<article class="milestone"><small>JUN 2023</small><strong>GitHub journey begins</strong><p>Started the public GitHub account.</p></article>
+<article class="milestone"><small>2025</small><strong>Web and backend learning</strong><p>Studied JavaScript, Node.js and DSA, building a foundation in full-stack development.</p></article>
+<article class="milestone"><small>2026</small><strong>Full-stack projects and applied AI</strong><p>Working on Newbert as the flagship product, plus DevTinder and AI-assisted video workflows.</p></article>
+<article class="milestone"><small>DEC 2026</small><strong>Retrieval and LLM engineering</strong><p>Experimenting with embeddings, Qdrant and RAG; working toward more reliable retrieval, evaluation and integration.</p></article>
+</div></section>
+<footer>Built as a lightweight, keyboard-accessible companion to my GitHub profile. No tracking scripts. Motion respects reduced-motion preferences.</footer>
+</main>
+<script>
+(function(){
+const motion=window.matchMedia('(prefers-reduced-motion: reduce)');
+const tree=document.querySelector('.tree');
+document.getElementById('expand').addEventListener('click',()=>tree.querySelectorAll('details').forEach(d=>{d.open=true}));
+document.getElementById('collapse').addEventListener('click',()=>tree.querySelectorAll('details').forEach(d=>{d.open=false}));
+let pending=false,lastX=0,lastY=0;
+document.addEventListener('pointermove',e=>{
+ if(motion.matches||e.pointerType==='touch')return;
+ lastX=e.clientX;lastY=e.clientY;
+ if(!pending){pending=true;requestAnimationFrame(()=>{pending=false;document.documentElement.style.setProperty('--mx',lastX+'px');document.documentElement.style.setProperty('--my',lastY+'px');const graphic=document.querySelector('.hero svg');graphic.style.transform='translate('+((lastX/window.innerWidth-.5)*10)+'px,'+((lastY/window.innerHeight-.5)*10)+'px)'})}
+},{passive:true});
+if(!motion.matches&&'IntersectionObserver' in window){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.05});document.querySelectorAll('.reveal').forEach(e=>{e.classList.add('ready');io.observe(e)})}
+})();
+</script>
+</body>
+</html>
