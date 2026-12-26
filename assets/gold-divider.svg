@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 28" width="1080" height="28" role="img" aria-label="Gold and crimson divider">
+<defs><linearGradient id="line"><stop stop-color="#851C18" stop-opacity="0"/><stop offset=".25" stop-color="#A4201C"/><stop offset=".5" stop-color="#EEC284"/><stop offset=".75" stop-color="#A4201C"/><stop offset="1" stop-color="#851C18" stop-opacity="0"/></linearGradient></defs>
+<path d="M0 13H510L518 14L510 15H0ZM1080 13H570L562 14L570 15H1080Z" fill="url(#line)"/>
+<path d="M540 1Q542 12 553 14Q542 16 540 27Q538 16 527 14Q538 12 540 1Z" fill="#EEC284" stroke="#AD542C"/>
+<g fill="#A4201C"><circle cx="523" cy="14" r="2"/><circle cx="557" cy="14" r="2"/></g></svg>

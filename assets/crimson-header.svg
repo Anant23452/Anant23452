@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="316" viewBox="0 0 1200 316" role="img" aria-labelledby="title desc">
+<title id="title">Anant Patel • Building Newbert</title>
+<desc id="desc">Gold lettering and a five-point crown on a deep crimson background. AI engineering and full-stack development.</desc>
+<defs>
+ <radialGradient id="velvet" cx="79%" cy="43%" r="80%"><stop stop-color="#C42B20"/><stop offset=".27" stop-color="#8C1818"/><stop offset=".64" stop-color="#400E12"/><stop offset="1" stop-color="#110C0E"/></radialGradient>
+ <linearGradient id="metal" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#B56332"/><stop offset=".24" stop-color="#FFE7AD"/><stop offset=".44" stop-color="#E7A05B"/><stop offset=".63" stop-color="#FFF3C9"/><stop offset=".84" stop-color="#EEC284"/><stop offset="1" stop-color="#A84C21"/></linearGradient>
+ <linearGradient id="letter" x2=".12" y2="1"><stop stop-color="#FFF7D7"/><stop offset=".45" stop-color="#FFE4A5"/><stop offset=".79" stop-color="#EEC284"/><stop offset="1" stop-color="#D28144"/></linearGradient>
+ <linearGradient id="silk"><stop stop-color="#F69C50" stop-opacity="0"/><stop offset=".4" stop-color="#EEC284"/><stop offset=".7" stop-color="#D36A31"/><stop offset="1" stop-color="#FFF1C1"/></linearGradient>
+ <radialGradient id="black"><stop stop-color="#371A18"/><stop offset="1" stop-color="#110C0E"/></radialGradient>
+ <clipPath id="clip"><rect width="1200" height="316" rx="16"/></clipPath>
+ <path id="star" d="M0-12Q1-1 10 0Q1 1 0 12Q-1 1-10 0Q-1-1 0-12Z" fill="#FFEDBB"/>
+ <path id="crown" d="M-76 2Q-59-16-94-44Q-44-9-55-65Q-18-1 0-87Q18-1 55-65Q44-9 94-44Q59-16 76 2Q0-23-76 2Z"/>
+</defs>
+<g clip-path="url(#clip)">
+ <rect width="1200" height="316" fill="url(#velvet)"/>
+ <g stroke="url(#silk)" fill="none" stroke-width=".9" opacity=".45">
+ <path d="M300 338C673 332 760 -27 1230 92"/>
+ <path d="M312 338C678 326 768 -15 1230 97"/>
+ <path d="M324 338C683 320 776 -3 1230 102"/>
+ <path d="M336 338C688 314 784 9 1230 107"/>
+ <path d="M348 338C693 308 792 21 1230 112"/>
+ <path d="M360 338C698 302 800 33 1230 117"/>
+ <path d="M372 338C703 296 808 45 1230 122"/>
+ <path d="M384 338C708 290 816 57 1230 127"/>
+ <path d="M396 338C713 284 824 69 1230 132"/>
+ <path d="M408 338C718 278 832 81 1230 137"/>
+ <path d="M420 338C723 272 840 93 1230 142"/>
+ <path d="M432 338C728 266 848 105 1230 147"/>
+ <path d="M444 338C733 260 856 117 1230 152"/>
+ <path d="M456 338C738 254 864 129 1230 157"/>
+ <path d="M468 338C743 248 872 141 1230 162"/>
+ <path d="M480 338C748 242 880 153 1230 167"/>
+ <path d="M492 338C753 236 888 165 1230 172"/>
+ <path d="M504 338C758 230 896 177 1230 177"/>
+ </g>
+ <g fill="none" stroke="url(#metal)" opacity=".7">
+ <rect x="13" y="13" width="1174" height="290" rx="9"/>
+ <path d="M31 49V31H49M1151 31H1169V49M31 267V285H49M1151 285H1169V267" stroke-width="2"/>
+ </g>
+ <g transform="translate(955 158)">
+ <circle r="145" fill="none" stroke="#F5B764" opacity=".4" stroke-dasharray="1 5.1" stroke-width="5"/>
+ <circle r="133" fill="none" stroke="url(#metal)"/>
+ <circle r="123" fill="url(#black)" stroke="url(#metal)" stroke-width="2"/>
+ <circle r="116" fill="none" stroke="#AE6D3E" opacity=".55"/>
+ <use xlink:href="#crown" fill="url(#metal)" transform="translate(0 -1)"/>
+ <path d="M-72-6L-81-32Q-40-6-50-47Q-19 1 0-64Q19 1 50-47Q40-6 81-32L72-6Q0-28-72-6Z" fill="#5B1515"/>
+ <path d="M0-51L8-34L0-23L-8-34Z" fill="url(#metal)"/>
+ <g fill="none" stroke="url(#metal)" stroke-linecap="round">
+ <path d="M-74 10Q0-13 74 10M-71 18Q0-4 71 18" stroke-width="3"/>
+ <path d="M-69 26Q-12 4 69 26" stroke-width="1"/>
+ <path d="M-65 31Q-10 16 65 31" stroke-width="1"/>
+ <path d="M-61 36Q-8 28 61 36" stroke-width="1"/>
+ <path d="M-57 41Q-6 40 57 41" stroke-width="1"/>
+ <path d="M-53 46Q-4 52 53 46" stroke-width="1"/>
+ <path d="M-49 51Q-2 64 49 51" stroke-width="1"/>
+ <path d="M-45 56Q0 76 45 56" stroke-width="1"/>
+ <path d="M-41 61Q2 88 41 61" stroke-width="1"/>
+ <path d="M-37 66Q4 100 37 66" stroke-width="2"/>
+ </g>
+ <use xlink:href="#star" y="-96"/><use xlink:href="#star" y="94"/><use xlink:href="#star" x="133"/><use xlink:href="#star" x="-133"/>
+ </g>
+ <g transform="translate(78 0)">
+ <use xlink:href="#star" x="9" y="81"/>
+ <text x="35" y="88" font-family="Arial, sans-serif" font-size="20" letter-spacing="5" font-weight="700" fill="#EEC284">BUILDING NEWBERT</text>
+ <text y="187" font-family="Georgia, 'Times New Roman', serif" font-size="82" textLength="670" lengthAdjust="spacingAndGlyphs" font-weight="bold" letter-spacing="1" fill="url(#letter)">ANANT PATEL</text>
+ <path d="M1 211H657" stroke="#EEC284" opacity=".47"/>
+ <text x="1" y="249" font-family="Arial, sans-serif" font-size="22" letter-spacing="2" fill="#F2DEB6">AI ENGINEERING  ·  FULL-STACK DEVELOPMENT</text>
+ </g>
+</g>
+</svg>
